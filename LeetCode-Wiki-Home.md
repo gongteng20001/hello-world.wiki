@@ -1,0 +1,1 @@
+This is a personal wiki just to take notes when I am doing the leetcode!
